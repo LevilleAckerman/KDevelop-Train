@@ -1,0 +1,22 @@
+# VS2022 相关文件
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.dll
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 编译输出
+out/
+build/
