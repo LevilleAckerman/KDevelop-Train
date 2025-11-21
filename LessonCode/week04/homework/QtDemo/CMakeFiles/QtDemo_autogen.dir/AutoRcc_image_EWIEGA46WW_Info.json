@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/KDevelop-Train/Example/QtDemo",
+	"CMAKE_SOURCE_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/KDevelop-Train",
+	"GENERATOR" : "Visual Studio 17 2022",
+	"INCLUDE_DIR" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen/include",
+	"INCLUDE_DIR_Debug" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen/include_Debug",
+	"INCLUDE_DIR_MinSizeRel" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen/include_MinSizeRel",
+	"INCLUDE_DIR_RelWithDebInfo" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen/include_RelWithDebInfo",
+	"INCLUDE_DIR_Release" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/QtDemo_autogen/include_Release",
+	"INPUTS" : 
+	[
+		"C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/KDevelop-Train/Example/QtDemo/image/peiqi.png"
+	],
+	"LOCK_FILE" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : true,
+	"OPTIONS" : [ "-name", "image" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_image.cpp",
+	"RCC_EXECUTABLE" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/thirdparty_install/vcpkg/installed/x64-windows/tools/qt5/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Used.txt",
+	"SETTINGS_FILE_Debug" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Used_Debug.txt",
+	"SETTINGS_FILE_MinSizeRel" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Used_MinSizeRel.txt",
+	"SETTINGS_FILE_RelWithDebInfo" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Used_RelWithDebInfo.txt",
+	"SETTINGS_FILE_Release" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Used_Release.txt",
+	"SOURCE" : "C:/Users/Leville/Desktop/\u91d1\u5c71\u8d44\u6599/KDevelop-Train/Example/QtDemo/image.qrc",
+	"VERBOSITY" : 0
+}

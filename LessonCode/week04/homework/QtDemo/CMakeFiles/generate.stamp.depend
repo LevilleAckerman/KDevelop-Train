@@ -1,0 +1,36 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-3.28/Modules/CMakeParseArguments.cmake
+C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/CMakeLists.txt
+C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/image.qrc
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5/Qt5Config.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5/Qt5ConfigVersion.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5/Qt5ModuleLocation.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Core/Qt5CoreConfig.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Core/Qt5CoreConfigExtras.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Core/Qt5CoreConfigVersion.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Core/Qt5CoreMacros.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5GuiConfig.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5GuiConfigVersion.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QGifPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QICNSPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QICOPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QJpegPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QMinimalIntegrationPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QOffscreenIntegrationPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QSvgIconPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QSvgPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QTgaPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QTiffPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QTuioTouchPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QWbmpPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QWebpPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QWindowsIntegrationPlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Gui/Qt5Gui_QXdgDesktopPortalThemePlugin.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake
+C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/share/cmake/Qt5Widgets/Qt5Widgets_QWindowsVistaStylePlugin.cmake

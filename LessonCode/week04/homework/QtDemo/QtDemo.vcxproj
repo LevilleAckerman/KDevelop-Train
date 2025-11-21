@@ -1,0 +1,580 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AE99EE7B-5346-3135-B993-E138275393C9}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>StoryOfMice</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Leville\Desktop\金山资料\Debug\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">QtDemo.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">QtDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Leville\Desktop\金山资料\Debug\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">QtDemo.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">QtDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Leville\Desktop\金山资料\Debug\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">QtDemo.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">QtDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Leville\Desktop\金山资料\Debug\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">QtDemo.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">QtDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Debug;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtWidgets" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtGui" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtCore" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/tools/qt5/mkspecs/win32-msvc" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Debug;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Debug;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC and UIC for target QtDemo</Message>
+      <Command>setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutogenInfo.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message>
+      </Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/Leville/Desktop/金山资料/Debug/bin/Debug/QtDemo.exe -installedDir C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/debug/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\debug\lib\Qt5Widgetsd.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\debug\lib\Qt5Guid.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\debug\lib\Qt5Cored.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\debug\lib\manual-link\qtmaind.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Leville/Desktop/金山资料/Debug/bin/Debug/QtDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Leville/Desktop/金山资料/Debug/bin/Debug/QtDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Release;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtWidgets" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtGui" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtCore" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/tools/qt5/mkspecs/win32-msvc" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Release;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_Release;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC and UIC for target QtDemo</Message>
+      <Command>setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutogenInfo.json Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message>
+      </Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/Leville/Desktop/金山资料/Debug/bin/Release/QtDemo.exe -installedDir C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Widgets.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Gui.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Core.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\manual-link\qtmain.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Leville/Desktop/金山资料/Debug/bin/Release/QtDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Leville/Desktop/金山资料/Debug/bin/Release/QtDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_MinSizeRel;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtWidgets" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtGui" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtCore" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/tools/qt5/mkspecs/win32-msvc" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_MinSizeRel;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_MinSizeRel;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC and UIC for target QtDemo</Message>
+      <Command>setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutogenInfo.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message>
+      </Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/Leville/Desktop/金山资料/Debug/bin/MinSizeRel/QtDemo.exe -installedDir C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Widgets.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Gui.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Core.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\manual-link\qtmain.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Leville/Desktop/金山资料/Debug/bin/MinSizeRel/QtDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Leville/Desktop/金山资料/Debug/bin/MinSizeRel/QtDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_RelWithDebInfo;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtWidgets" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtGui" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/include/qt5/QtCore" /external:I "C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/tools/qt5/mkspecs/win32-msvc" /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;QT_NO_DEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_RelWithDebInfo;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\include_RelWithDebInfo;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtWidgets;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtGui;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\include\qt5\QtCore;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC and UIC for target QtDemo</Message>
+      <Command>setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutogenInfo.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message>
+      </Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/Leville/Desktop/金山资料/Debug/bin/RelWithDebInfo/QtDemo.exe -installedDir C:/Users/Leville/Desktop/金山资料/thirdparty_install/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Widgets.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Gui.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\Qt5Core.lib;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\lib\manual-link\qtmain.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/Leville/Desktop/金山资料/Debug/bin/RelWithDebInfo/QtDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/Leville/Desktop/金山资料/Debug/bin/RelWithDebInfo/QtDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\mainwindow.ui">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating ui_mainwindow.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\uic.exe -o C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/ui_mainwindow.h C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/mainwindow.ui
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\ui_mainwindow.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating ui_mainwindow.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\uic.exe -o C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/ui_mainwindow.h C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/mainwindow.ui
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\ui_mainwindow.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating ui_mainwindow.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\uic.exe -o C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/ui_mainwindow.h C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/mainwindow.ui
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\ui_mainwindow.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating ui_mainwindow.h</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\uic.exe -o C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/ui_mainwindow.h C:/Users/Leville/Desktop/金山资料/KDevelop-Train/Example/QtDemo/mainwindow.ui
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\ui_mainwindow.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Leville\Desktop\金山资料\Debug\CMakeFiles\264805e6f0ae0d2c36fe174ae924c417\qrc_image.cpp.rule">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Automatic RCC for image.qrc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Release
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image.qrc;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\CMakeFiles\QtDemo_autogen.dir\AutoRcc_image_EWIEGA46WW_Info.json;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image\peiqi.png;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\rcc.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\EWIEGA46WW\qrc_image.cpp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Automatic RCC for image.qrc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Release
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image.qrc;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\CMakeFiles\QtDemo_autogen.dir\AutoRcc_image_EWIEGA46WW_Info.json;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image\peiqi.png;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\rcc.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\EWIEGA46WW\qrc_image.cpp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Automatic RCC for image.qrc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Release
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image.qrc;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\CMakeFiles\QtDemo_autogen.dir\AutoRcc_image_EWIEGA46WW_Info.json;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image\peiqi.png;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\rcc.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\EWIEGA46WW\qrc_image.cpp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Automatic RCC for image.qrc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json Release
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc C:/Users/Leville/Desktop/金山资料/Debug/Example/QtDemo/CMakeFiles/QtDemo_autogen.dir/AutoRcc_image_EWIEGA46WW_Info.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image.qrc;C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\CMakeFiles\QtDemo_autogen.dir\AutoRcc_image_EWIEGA46WW_Info.json;C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image\peiqi.png;C:\Users\Leville\Desktop\金山资料\thirdparty_install\vcpkg\installed\x64-windows\tools\qt5\bin\rcc.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\EWIEGA46WW\qrc_image.cpp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\mocs_compilation_Debug.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="gamescene.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="mainwindow.cpp" />
+    <ClCompile Include="molesettings.cpp" />
+    <ClInclude Include="gamescene.h" />
+    <ClInclude Include="mainwindow.h" />
+    <ClInclude Include="molesettings.h" />
+    <ClInclude Include="resource.h" />
+    <None Include="C:\Users\Leville\Desktop\金山资料\KDevelop-Train\Example\QtDemo\image.qrc">
+    </None>
+    <ClCompile Include="C:\Users\Leville\Desktop\金山资料\Debug\Example\QtDemo\QtDemo_autogen\EWIEGA46WW\qrc_image.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Leville\Desktop\金山资料\Debug\ZERO_CHECK.vcxproj">
+      <Project>{FEC09465-ADFD-37DE-8686-9FDC3D78A505}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="StoryOfMice.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMakeList.txt" />
+    <Text Include="CMakeLists.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

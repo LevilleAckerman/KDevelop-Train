@@ -1,10 +1,17 @@
-﻿#include "mainwindow.h"
-#include <QApplication>
+﻿#include <QApplication>
+#include "mainwindow.h"
 
-int main(int argc, char *argv[])
+int main(int argc, char* argv[])
 {
-    QApplication a(argc, argv);
-    MainWindow w;
-    w.show();
-    return a.exec();
+    QApplication app(argc, argv);
+
+    // Set application information
+    app.setApplicationName("Whack A Mole Typing Game");
+    app.setApplicationVersion("1.0");
+    app.setOrganizationName("TypingMaster");
+
+    MainWindow window;
+    window.show();
+
+    return app.exec();
 }
